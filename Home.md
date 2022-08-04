@@ -1,5 +1,3 @@
-# Welcome to the typecho_vercel wiki!
-
 # Vercel部署Typecho博客系统
 
 ## 一键部署
